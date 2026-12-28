@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:059669&height=180&section=header&text=%EB%8F%99%EB%84%A4%ED%94%BD&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EA%B0%80%EA%B2%8C%EC%9D%98%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%9D%84%20%EC%9D%B4%EC%9B%83%EA%B3%BC%20%EB%82%98%EB%88%84%EB%8A%94%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20SNS&descAlignY=70&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:059669&height=180&section=header&text=%EB%8F%99%EB%84%A4%ED%94%BD&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EA%B0%80%EA%B2%8C%EC%9D%98%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%9D%84%20%EC%9D%B4%EC%9B%83%EA%B3%BC%20%EB%82%98%EB%88%84%EB%8A%94%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20SNS&descAlignY=70&descSize=16)" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:059669&height=180&section=header&text=%EB%8F%99%EB%84%A4%ED%94%BD&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=%EA%B0%80%EA%B9%8C%EC%9A%B4%20%EA%B0%80%EA%B2%8C%EC%9D%98%20%EC%A2%8B%EC%9D%80%20%EC%86%8C%EC%8B%9D%EC%9D%84%20%EC%9D%B4%EC%9B%83%EA%B3%BC%20%EB%82%98%EB%88%84%EB%8A%94%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20SNS&descAlignY=70&descSize=16" width="100%" />
 
   <p>
-    <img src="[https://img.shields.io/badge/Node.js-22.5+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-22.5+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)" />
-    <img src="[https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)" />
-    <img src="[https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)" />
-    <img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)" />
-    <img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)" />
-    <img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)" />
+    <img src="https://img.shields.io/badge/Node.js-22.5+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+    <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+    <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+    <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+    <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+    <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
   </p>
 
   <p>
