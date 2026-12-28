@@ -63,7 +63,7 @@
 
 | 소식 작성 · 수정 | 좋아요 · 댓글 및 모바일 화면 |
 | :---: | :---: |
-| <img src="images/cafesnsnode04.png" alt="소식 작성 및 수정 화면" width="100%" /> | <img src="images/cafesnsnode01.png" alt="좋아요, 댓글 및 모바일 화면" width="100%" /> |
+| <img src="images/cafesnsnode05.png" alt="소식 작성 및 수정 화면" width="100%" /> | <img src="images/cafesnsnode01.png" alt="좋아요, 댓글 및 모바일 화면" width="100%" /> |
 
 ---
 
