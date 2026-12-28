@@ -59,11 +59,11 @@
 
 | 로그인 · 가입 화면 | 지역 피드 · 태그 검색 |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="로그인 및 가입 화면" width="100%" /> | <img src="images/a.jpg" alt="지역 피드 및 검색 화면" width="100%" /> |
+| <img src="images/cafesnsnode02.png" alt="로그인 및 가입 화면" width="100%" /> | <img src="images/cafesnsnode03.png" alt="지역 피드 및 검색 화면" width="100%" /> |
 
 | 소식 작성 · 수정 | 좋아요 · 댓글 및 모바일 화면 |
 | :---: | :---: |
-| <img src="images/a.jpg" alt="소식 작성 및 수정 화면" width="100%" /> | <img src="images/a.jpg" alt="좋아요, 댓글 및 모바일 화면" width="100%" /> |
+| <img src="images/cafesnsnode04.png" alt="소식 작성 및 수정 화면" width="100%" /> | <img src="images/cafesnsnode01.png" alt="좋아요, 댓글 및 모바일 화면" width="100%" /> |
 
 ---
 
